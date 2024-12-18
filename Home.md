@@ -205,7 +205,7 @@ Le ping vers [www.woodytoys.lab](http://www.woodytoys.lab/) qui fonctionne :
 
 ![image](https://github.com/user-attachments/assets/20446c8d-3f0f-492c-a5e5-e623bcd0a341)
 
-Les digs fonctionnent également (inverse ou pas) 
+Les digs fonctionnent également 
 
 ![image](https://github.com/user-attachments/assets/0e04c8c9-120a-448d-a1d8-c333001765fb)
 
